@@ -39,3 +39,7 @@ Review `different` and `unknown` independently. Any known difference sets status
 The script reads a stored Dock preference. An unset or unrecognized position yields null. It asks [NSWorkspace](https://developer.apple.com/documentation/appkit/nsworkspace/urlforapplication%28toopen%3A%29-7qkzf) about two example URLs. Their handlers are identified by bundle ID. App versions, work profiles, domain-specific routing, visible Dock placement and actual navigation are outside this check.
 
 Keep snapshots local if app identifiers are sensitive. Use small trusted JSON files with unique keys. No settings are imported or changed. Tested on macOS 27.3.
+
+## License
+
+[MIT](LICENSE)
